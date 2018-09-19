@@ -1,0 +1,1 @@
+Python-based framework for Electrical Impedance Tomography (EIT)
