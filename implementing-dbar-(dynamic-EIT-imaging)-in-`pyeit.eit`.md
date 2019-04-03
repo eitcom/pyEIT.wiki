@@ -1,6 +1,6 @@
-Some resource provided by Sarah Hamilton.
+*Here are some resources provided by Sarah Hamilton.*
 
-Yes, thank you for your interest and work on pyEIT.  I can point you to some d-bar codes posted by Dr. Samuli Siltanen (University of Helsinki).  Please see
+Yes, thank you for your interest and work on pyEIT.  I can point you to some d-bar codes posted by Dr. Samuli Siltanen (University of Helsinki).  Please see:
 
 [https://wiki.helsinki.fi/display/mathstatHenkilokunta/EIT+with+the+D-bar+method%3A+smooth+and+radial+case](https://wiki.helsinki.fi/display/mathstatHenkilokunta/EIT+with+the+D-bar+method%3A+smooth+and+radial+case)
 
@@ -15,6 +15,8 @@ He also has posted codes on his blog ([https://www.fips.fi/EIT_dataset.php](http
 Isaacson D, Mueller J L, Newell J and Siltanen S 2004,
 Reconstructions of chest phantoms by the d-bar method for electrical impedance tomography,
 IEEE Transactions on Medical Imaging 23(7), pp. 821- 828. PDF (330 KB)
+
+[https://ieeexplore.ieee.org/document/1309705/](https://ieeexplore.ieee.org/document/1309705/)
 
 or
 
