@@ -1,3 +1,5 @@
+**byliu:** firstly, a difference 2D EIT imaging examples using d-bar with 16 discrete electrodes without CEM.
+
 *Here are some resources provided by Sarah Hamilton.*
 
 Yes, thank you for your interest and work on pyEIT.  I can point you to some d-bar codes posted by Dr. Samuli Siltanen (University of Helsinki).  Please see:
