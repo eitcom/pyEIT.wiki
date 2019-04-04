@@ -12,3 +12,10 @@ He also has posted codes on his blog ([https://www.fips.fi/EIT_dataset.php](http
 
   2. 2D D-bar reconstructions of human chest and tank data using an improved approximation to the scattering transform M DeAngelo and J L Mueller, Published 7 January 2010, 2010 Institute of Physics and Engineering in Medicine, Physiological Measurement, Volume 31, Number 2.
 [http://iopscience.iop.org/article/10.1088/0967-3334/31/2/008/meta](http://iopscience.iop.org/article/10.1088/0967-3334/31/2/008/meta)
+
+**updated, 2019-04-04**
+
+The dbar code can be found at https://blog.fips.fi/
+
+  1. https://blog.fips.fi/tomography/eit/the-d-bar-method-for-electrical-impedance-tomography-simulated-data/
+  2. https://blog.fips.fi/tomography/eit/the-d-bar-method-for-electrical-impedance-tomography-experimental-data/
